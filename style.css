@@ -126,11 +126,13 @@ body, html {
 }
 
 .main-title {
-    font-size: 2.8rem;
+    font-size: clamp(2rem, 8vw, 2.8rem);
     font-weight: 900;
     line-height: 1.2;
     margin-bottom: 1rem;
     text-shadow: 2px 4px 10px rgba(0,0,0,0.9);
+    word-break: keep-all;
+    overflow-wrap: break-word;
 }
 
 .sub-title {
@@ -215,18 +217,14 @@ body, html {
 
 .number-link {
     display: block;
-    font-size: 3rem;
+    font-size: clamp(2rem, 9vw, 3rem);
     font-weight: 900;
-    color: #fff;
+    color: var(--primary-light);
     text-decoration: none;
     letter-spacing: 1px;
     margin-bottom: 1.5rem;
-    text-shadow: 0 4px 15px rgba(212, 175, 55, 0.8);
-    background: linear-gradient(to right, #fff, var(--primary), var(--primary-light));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: pulse 1.5s infinite;
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.6);
+    white-space: nowrap;
 }
 
 .guide-text {
